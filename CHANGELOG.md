@@ -18,4 +18,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Fixed
 
+- CI no longer hides the test result: `npm test` runs without `|| true`, a real `node:test` smoke test exists, the GitHub workflow runs on `test`, `preview` and `main`, and the GitLab job runs the same tests instead of `exit 0`.
+
 ### Security
